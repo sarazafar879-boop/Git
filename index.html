@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Wedding Card Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Wedding Card Designer</h1>
+        <form id="weddingForm">
+            <label>Bride's Name: <input type="text" id="brideName" required></label><br>
+            <label>Groom's Name: <input type="text" id="groomName" required></label><br>
+            <label>Date: <input type="date" id="weddingDate" required></label><br>
+            <label>Venue: <input type="text" id="venue" required></label><br>
+            <label>Message: <input type="text" id="message" placeholder="You are invited!" required></label><br>
+        </form>
+        <h2>Choose a Card Design</h2>
+        <div class="card-templates">
+            <button type="button" class="template-btn" data-template="classic">Classic</button>
+            <button type="button" class="template-btn" data-template="floral">Floral</button>
+            <button type="button" class="template-btn" data-template="modern">Modern</button>
+        </div>
+        <h2>Preview</h2>
+        <div id="cardPreview">
+            <!-- Card preview will be rendered here -->
+        </div>
+    <button id="downloadBtn" type="button" class="action-btn">Download Card</button>
+    <button id="saveBtn" type="button" class="action-btn">Save Card</button>
+    <button id="loadCardsBtn" type="button" class="action-btn">View Saved Cards</button>
+        <div id="savedCardsSection" style="margin-top:32px;">
+            <h2>Saved Cards</h2>
+            <div id="savedCardsList"></div>
+        </div>
+    </div>
+</script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
